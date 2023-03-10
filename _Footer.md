@@ -1,1 +1,1 @@
-Copyedrighted by Elise 2023
+Copyrighted by Elise 2023
