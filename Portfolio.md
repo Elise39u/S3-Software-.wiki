@@ -3,6 +3,7 @@ Welkom to mijn portfolio pagina voor semester 3.
 Op deze pagina wil ik aan de hand van een aantal bewijzen aantonen dat ik bepaalde leerdoelen heb behaald.   
 Voor leerdoelen waar er nog onvoldoende bewijs voor is wil ik een kleine plan van aanpak achter laten.    
 De leerdoelen kunnen rechts gevonden worden in de wiki    
+Ook is er een pagina rechts in de wiki genaamd **Leerdoelen** die alle leerdoelen voor het semester toont
 
 ## Opbouw
 De pagina's worden als volgt opgebouwd per leerdoel. 
